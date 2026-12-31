@@ -19,6 +19,8 @@ Setting a home with a name you already use moves that home in UltiEssentials. Ul
 
 `/homes` lists homes in chat in UltiEssentials 4.0.2 and earlier. Later releases open a dialog where players select a home to teleport.
 
+Grant the permissions in the last column to the players who need them. `ultikits.home.command.all` has no effect in UltiEssentials.
+
 ## Limits and warmup
 
 | UltiHome | UltiEssentials |
@@ -31,6 +33,13 @@ Setting a home with a name you already use moves that home in UltiEssentials. Ul
 
 `ultiessentials.home.max.<number>` accepts 1 to 100. The highest number a player holds applies.
 
+Do not copy the old values without checking them. `default-max-homes` accepts 1 to 100 and `teleport-warmup` accepts 0 to 60 seconds. UltiEssentials does not load with a value outside these ranges. In UltiHome a limit of `0` meant no limit. Grant `ultiessentials.home.unlimited` instead.
+
 ## Existing homes
 
-Homes saved by UltiHome are not migrated. Players need to set them again with `/sethome <name>`. Back up the UltiHome data before removing the module if you want to look up the old locations.
+Homes saved by UltiHome are not migrated. Before removing the module:
+
+1. Back up its data.
+2. Ask players to open `/home list` and write down the world and coordinates of each home.
+
+After installing UltiEssentials, players set their homes again with `/sethome <name>`. Names are not case-sensitive there: `Base` and `base` are the same home, and setting the second one moves the first.
